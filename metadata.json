@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel Security Suite",
+  "description": "A comprehensive device security dashboard featuring system monitoring, threat scanning, and an AI-powered security advisor using Gemini.",
+  "requestFramePermissions": []
+}
